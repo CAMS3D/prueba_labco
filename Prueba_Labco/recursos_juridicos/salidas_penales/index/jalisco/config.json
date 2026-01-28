@@ -1,0 +1,7 @@
+{
+  "created_at": "2026-01-27 19:32:47",
+  "bi_model_name": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "model_name": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "embed_dim": 384,
+  "doc_count": 84
+}
